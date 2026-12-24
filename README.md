@@ -1,19 +1,33 @@
-# Bastian Osses Ulloa
+<p align="center">
+  <img src="./assets/header.svg" alt="Bastian Osses Ulloa — Software, integraciones y automatización" width="100%" />
+</p>
 
-Desarrollo de software, integraciones y automatización de procesos.
+### Software que conecta herramientas, datos y procesos.
 
-Trabajo en aplicaciones web, herramientas de gestión e integración de datos. Este perfil reúne mis proyectos personales y el acceso a los proyectos de Bitspa y Hergos.
+Soy Bastian. Desarrollo aplicaciones web, herramientas de gestión e integraciones para simplificar el trabajo cotidiano. Me interesa convertir procesos manuales en soluciones claras y mantenibles.
 
-## Espacios de trabajo
+<br />
 
-| Espacio | Enfoque |
-| --- | --- |
-| [Proyectos personales](https://github.com/BastianOssesUlloa?tab=repositories) | Aplicaciones, herramientas y aprendizaje continuo. |
-| [Bitspa](https://github.com/Bitspa-Co) | Aplicaciones web y soluciones de gestión. |
-| [Hergos](https://github.com/Hergos-Co) | Integraciones para Navisworks, Power BI y visualización de datos. |
+**01 / EN QUÉ TRABAJO**
 
-## Tecnologías
+| Aplicaciones | Integraciones | Automatización |
+| :--- | :--- | :--- |
+| Herramientas web y sistemas de gestión. | Conexión entre herramientas, modelos y datos. | Menos tareas repetitivas y procesos más simples. |
 
-C# · .NET · TypeScript · Python · Power BI · Git
+<br />
 
-Parte de mi trabajo está en repositorios privados. Los proyectos públicos están disponibles en la pestaña **Repositories**.
+**02 / TECNOLOGÍAS**
+
+`C#` · `.NET` · `TypeScript` · `Python` · `Power BI` · `Git`
+
+<br />
+
+**03 / ESPACIOS DE TRABAJO**
+
+**[Bitspa ↗](https://github.com/Bitspa-Co)** &nbsp; Aplicaciones web y soluciones de gestión.
+
+**[Hergos ↗](https://github.com/Hergos-Co)** &nbsp; Integración de Navisworks, Power BI y visualización de datos.
+
+---
+
+<sub>Mis proyectos se mantienen privados. Este repositorio contiene únicamente mi presentación.</sub>

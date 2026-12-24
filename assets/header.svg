@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" aria-labelledby="title description">
+  <title id="title">Bastian Osses Ulloa</title>
+  <desc id="description">Software, integraciones y automatización. Cabecera oscura con una cuadrícula y detalles en cian.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111c2d"/>
+      <stop offset="1" stop-color="#090e17"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#91b4ce" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="264" rx="18" fill="url(#background)"/>
+  <rect width="960" height="264" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="958" height="262" rx="17" fill="none" stroke="#27364a"/>
+  <rect x="48" y="47" width="28" height="3" rx="1.5" fill="#67e8f9"/>
+  <text x="88" y="53" fill="#b1c2d4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">BASTIANOSSESULLOA / GITHUB</text>
+  <text x="46" y="129" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="47" font-weight="650" letter-spacing="-1.5">Bastian Osses Ulloa<tspan fill="#67e8f9">.</tspan></text>
+  <text x="49" y="172" fill="#b1c2d4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19">Software · Integraciones · Automatización</text>
+  <path d="M 49 215 H 911" stroke="#27364a"/>
+  <text x="49" y="240" fill="#8197ae" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1">CONECTAR / SIMPLIFICAR / CONSTRUIR</text>
+  <g fill="none" stroke="#67e8f9" stroke-width="1.4" opacity=".7">
+    <rect x="814" y="74" width="66" height="66" rx="14"/>
+    <path d="m 839 95 -11 12 11 12 m 17 -24 11 12 -11 12 m -9 -29 -5 34"/>
+    <path d="M 880 107 H 905 V 162 H 862" stroke-opacity=".35"/>
+    <circle cx="859" cy="162" r="3" fill="#67e8f9" stroke="none"/>
+  </g>
+</svg>
