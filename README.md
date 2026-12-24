@@ -28,6 +28,12 @@ Soy Bastian. Desarrollo aplicaciones web, herramientas de gestión e integracion
 
 **[Hergos ↗](https://github.com/Hergos-Co)** &nbsp; Integración de Navisworks, Power BI y visualización de datos.
 
+<br />
+
+**04 / CONECTEMOS**
+
+[LinkedIn ↗](https://www.linkedin.com/in/bastian-osses-ulloa/)
+
 ---
 
 <sub>Mis proyectos se mantienen privados. Este repositorio contiene únicamente mi presentación.</sub>
